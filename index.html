@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Выбор ПВЗ — GalStore</title>
+<title>Выбор ПВЗ — Игруля</title>
 
 <script src="https://api-maps.yandex.ru/2.1/?apikey=a031f101-7f0b-4ef9-9399-a705c647d33f&lang=ru_RU" type="text/javascript"></script>
 
@@ -82,19 +82,18 @@ const initData = tg?.initData || '';
 
 
 /* =========================================================
-   GALSTORE BACKEND API
+   Игруля BACKEND API
    =========================================================
    
    Яндекс.Карты работают отдельно.
    
-   Все запросы к ПВЗ идут через backend GalStore,
+   Все запросы к ПВЗ идут через backend Игруля,
    который запущен локально на порту 8080.
    
    НЕ путать с API Яндекс.Карт.
    ========================================================= */
 
-const API_BASE_URL='https://127.0.0.1:8443';
-
+const API_BASE_URL = 'https://api.igrulyashop.ru';
 
 /* =========================================================
    TOKEN CHECK
@@ -548,7 +547,7 @@ async function load(){
         /* =========================================
            ВАЖНО:
            API ЗАПРОС ИДЕТ НЕ В GITHUB PAGES,
-           А В ЛОКАЛЬНЫЙ BACKEND GALSTORE.
+           А В ЛОКАЛЬНЫЙ BACKEND Игруля.
            ========================================= */
 
         const r = await fetch(
